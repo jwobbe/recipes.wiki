@@ -14,21 +14,22 @@ This method uses a two-stage temperature approach to maximize smoke flavor up fr
 ### The Meat
 * **1 (2.75 lb) Beef Chuck Roast**: Look for one with good marbling.
 
-### The Binder & Rub (Bark Builder)
+### The Binder & Rub (Mild Bark Builder)
 * **Binder:** 1 tbsp yellow mustard, Worcestershire sauce, or olive oil 
-* **Coarse Black Pepper:** 2 tbsp (coarse is key for a heavy bark)
 * **Kosher Salt:** 1.5 tbsp
 * **Granulated Garlic:** 1 tbsp
-* **Paprika (Optional):** 1 tsp (for color)
+* **Onion Powder:** 1 tbsp (Adds savory depth to replace the pepper)
+* **Smoked Paprika:** 1 tbsp (Crucial for building a thick, dark bark and color without adding heat)
+* **Black Pepper:** Just a tiny pinch, or omit entirely.
 
 ### The Braise (For the Wrap)
-* **Beef Broth or Stout Beer:** 1/4 cup
+* **Red Wine or Cola:** 1/4 cup
 * **Butter:** 2-3 pats
 
 ---
 
 ## Equipment
-* Pellet grill with controller (e.g., Fireboard pellet drive)
+* Pellet grill
 * Heavy-duty aluminum foil
 * Instant-read meat thermometer or leave-in probe
 
@@ -51,7 +52,7 @@ This method uses a two-stage temperature approach to maximize smoke flavor up fr
 
 ### 4. The Texas Crutch (1.5 - 2 Hours)
 1. **Wrap:** Pull the roast off the grill. Lay out two sheets of heavy-duty aluminum foil. Place the roast in the center.
-2. **Add Moisture:** Pour your braising liquid (beef broth or beer) over the top and place the pats of butter on the meat.
+2. **Add Moisture:** Pour your braising liquid (red wine or cola) over the top and place the pats of butter on the meat.
 3. **Seal tightly:** Wrap the foil as tightly as possible around the meat to trap the steam. 
 4. **Finish Cooking:** Place the wrapped roast back on the grill at **275°F**. 
 5. **Probe for Tenderness:** Start checking the meat around the **200°F - 205°F** mark. The actual temperature doesn't matter as much as the feel: your probe should slide into the meat with zero resistance, like room-temperature butter.
