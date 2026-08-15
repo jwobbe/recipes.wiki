@@ -24,7 +24,7 @@ This method uses a two-stage temperature approach to maximize smoke flavor up fr
 
 ### The Braise (For the Wrap)
 * **Red Wine or Cola:** 1/4 cup
-* **Butter:** 2-3 pats
+* **Butter:** 2-3 pats (1 pat = ~1 tbsp slice)
 
 ---
 
