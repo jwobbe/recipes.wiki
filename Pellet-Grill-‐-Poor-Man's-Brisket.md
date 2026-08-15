@@ -12,7 +12,7 @@ This method uses a two-stage temperature approach to maximize smoke flavor up fr
 ## Ingredients
 
 ### The Meat
-* **1 (2.75 lb) Beef Chuck Roast**: Look for one with good marbling.
+* **1 (2 lb) Beef Chuck Roast**: Look for one with good marbling.
 
 ### The Binder & Rub (Mild Bark Builder)
 * **Binder:** 1 tbsp yellow mustard, Worcestershire sauce, or olive oil 
