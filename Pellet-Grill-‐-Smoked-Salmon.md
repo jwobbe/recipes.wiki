@@ -13,7 +13,7 @@
 * 3/4 cup non-iodized salt *(e.g., kosher or pickling salt)*
 * 1 tbsp "Deliciously Dill" seasoning *(or standard dried dill)*
 * 1 tbsp ground ginger
-* 1 tbsp course pepper
+* 1 tbsp coarse pepper
 
 ---
 
