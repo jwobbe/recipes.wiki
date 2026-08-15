@@ -5,7 +5,7 @@
 **The Meat, Wrap & Glaze**
 * 3 racks pork baby back ribs
 * ½ cup yellow mustard 
-* 1 cup apple juice or apple cider (divided: ¼ cup for the binder, ¾ cup for the foil wrap)
+* 1 cup apple juice or apple cider (**divided:** ¼ cup for the binder, ¾ cup for the foil wrap)
 * 1 ½ tbsp Worcestershire sauce
 * ¾ cup dark brown sugar (¼ cup per rack for the foil wrap)
 * ½ cup honey, slightly warmed so it drizzles easily (~2 ½ tbsp per rack)
