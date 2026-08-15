@@ -32,7 +32,7 @@ Throughout this cook, you will flip the ribs at very specific times. Here's the 
 ### Part 1: Prep & Rub
 1. **Prep the Ribs:** If present, flip the ribs bone-side up and remove the thin, papery membrane from the back of each rack (using a paper towel helps get a good grip). This is usually not necessary with Costco ribs. 
 2. **Mix the Rub:** In a small bowl, combine the dark brown sugar, coarse salt, paprika, onion powder, chili powder, and black pepper.
-3. **Apply Binder & Rub:** Pat the ribs dry. In a small bowl, whisk together the yellow mustard, ¼ cup of the apple juice, and the Worcestershire sauce. Apply a very light, even coat of this mustard mixture to both sides of the ribs. Sprinkle the rub evenly over the racks, pressing it in gently so it adheres. Let the ribs sit at room temperature for **20 minutes**.
+3. **Apply Binder & Rub:** Pat the ribs dry. In a small bowl, whisk together the yellow mustard, ¼ cup of the apple juice **(reserve the rest)**, and the Worcestershire sauce. Apply a very light, even coat of this mustard mixture to both sides of the ribs. Sprinkle the rub evenly over the racks, pressing it in gently so it adheres. Let the ribs sit at room temperature for **20 minutes**.
 
 ### Part 2: The "1" (Heavy Smoke Bath)
 4. **Fire Up:** Set your smoker to **180°F**. 
