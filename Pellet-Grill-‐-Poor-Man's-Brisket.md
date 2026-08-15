@@ -52,7 +52,8 @@ This method uses a two-stage temperature approach to maximize smoke flavor up fr
 
 ### 4. The Texas Crutch (1 - 1.25 Hours)
 1. **Wrap:** Pull the roast off the grill. Lay out two sheets of heavy-duty aluminum foil. Place the roast in the center.
-2. **Add Moisture:** Pour your braising liquid (red wine or cola) over the top and place the pats of butter on the meat.
+2. **Add Braising liquid:** Pour 1/4 cup braising liquid (red wine or cola) over the top 
+3. **Add Butter:** Place 2-3 pats of butter on the meat.
 3. **Seal tightly:** Wrap the foil as tightly as possible around the meat to trap the steam. 
 4. **Finish Cooking:** Place the wrapped roast back on the grill at **250°F**. 
 5. **Probe for Tenderness:** Start checking the meat after about 45 minutes in the foil. You are looking for an internal temp of **200°F - 205°F** where the probe slides in with zero resistance, like room-temperature butter.
