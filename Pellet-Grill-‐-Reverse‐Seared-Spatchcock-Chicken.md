@@ -6,7 +6,7 @@
 
 ## Ingredients
 *   1 Whole Chicken (4–5 lbs), spatchcocked
-*   Kosher salt (for the dry brine)
+*   1 1/2 tbsp Kosher salt (for the dry brine)
 
 **Salt-Free Rub:**
 *   1 tbsp Smoked Paprika
