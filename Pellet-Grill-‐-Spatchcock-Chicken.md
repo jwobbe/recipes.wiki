@@ -9,8 +9,8 @@
 *   1 1/2 tbsp Kosher salt (for the dry brine)
 
 **Salt-Free Rub:**
-*   1 tbsp Smoked Paprika
-*   1 tbsp Coarse Black Pepper
+*   4 tsp Smoked Paprika
+*   2 tsp Coarse Black Pepper
 *   1 tsp Garlic Powder
 *   1 tsp Onion Powder
 *   *Optional:* 1/2 tsp Cayenne pepper
