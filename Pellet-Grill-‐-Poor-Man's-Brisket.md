@@ -12,7 +12,7 @@ This method uses a two-stage temperature approach to maximize smoke flavor up fr
 ## Ingredients
 
 ### The Meat
-* **1 (2 lb) Beef Chuck Roast**: Look for one with good marbling.
+* **1 (2.75 lb) Beef Chuck Roast**: Look for one with good marbling.
 
 ### The Binder & Rub (Mild Bark Builder)
 * **Binder:** 1 tbsp yellow mustard, Worcestershire sauce, or olive oil 
@@ -46,9 +46,9 @@ This method uses a two-stage temperature approach to maximize smoke flavor up fr
 1. **Preheat:** Fire up the grill and set your controller to **180°F**.
 2. **Smoke:** Place the cold chuck roast directly on the grates. Let it roll at 180°F for exactly 2 hours. This lower temperature ensures maximum smoke absorption before the surface of the meat seals up.
 
-### 3. The Gentle Push (1.5 Hours)
+### 3. The Gentle Push (1.5 Hours / Max of 2 hours)
 1. **Bump the Heat:** After the initial smoke bath, increase the grill temperature to **250°F**. This lower heat protects the smaller roast from drying out while rendering the fat.
-2. **Build the Bark:** Let the roast continue cooking until the bark sets up nicely. You'll know it's ready when the internal temperature is hovering around **160°F** and the seasoning doesn't rub off when lightly touched.
+2. **Build the Bark:** Let the roast continue cooking until the bark sets up nicely. You'll know it's ready when the seasoning doesn't rub off when lightly touched.  This usually occurs between 1.5 and 2 hours into this stage of this cook.  The internal meat temperature will likely have stalled between **155°F** and **160°F**.
 
 ### 4. The Texas Crutch (1 - 1.25 Hours)
 1. **Wrap:** Pull the roast off the grill. Lay out two sheets of heavy-duty aluminum foil. Place the roast in the center.
