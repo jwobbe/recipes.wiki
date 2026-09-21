@@ -61,5 +61,5 @@ This method uses a two-stage temperature approach to maximize smoke flavor up fr
 ### 5. The Counter Rest (45 Minutes)
 1. **Vent:** As soon as the roast is probe-tender, pull it off the grill and place it on your kitchen counter. **Immediately open the foil** to let the massive wave of steam escape. Leave it open for 5 to 10 minutes to halt the carryover cooking process.
 2. **Tent:** Loosely fold the foil back over the meat (do not seal it tight). 
-3. **Rest:** Set a timer for exactly **45 minutes**. Let it rest undisturbed on the counter so the muscle fibers relax and lock in the moisture.
+3. **Rest:** Let it rest undisturbed on the counter for **45 minutes** so the muscle fibers relax and lock in the moisture.
 4. **Slice:** Identify the grain of the meat and slice *against* the grain for the most tender bite. 
