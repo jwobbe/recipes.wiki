@@ -53,4 +53,4 @@ Throughout this cook, you will flip the ribs at very specific times. Here's the 
 11. **Unwrap:** Remove the ribs from the foil (watch out for hot steam).
 12. **Sauce & Set:** Place the ribs back on the grates, **bone-side down**. Brush a generous layer of BBQ sauce over the top of the ribs. 
 13. **Finish:** Close the lid and let the ribs cook at **225°F** for **1 more hour**, or until the sauce is sticky and caramelized, and the internal temperature reaches roughly **200°F–205°F**.
-14. **Rest & Serve:** Remove the ribs, let them rest for **10 to 15 minutes**, then slice between the bones and serve
+14. **Rest & Serve:** Remove the ribs, let them rest loosely tented for **10 to 15 minutes**, then slice between the bones and serve
