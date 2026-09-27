@@ -45,13 +45,13 @@ Throughout this cook, you will flip the ribs at very specific times. Here's the 
 8. **Prepare the Foil:** Tear off two large sheets of heavy-duty aluminum foil for each rack. 
 9. **Wrap with Liquid:**
     1. Remove the ribs from the smoker. 
-    2. Place each rack **bone-side down** on its own foil packet.\
-    3. Distribute the dark brown sugar and drizzle the honey evenly over the meat
-    4. Pour ¼ cup of apple juice into the bottom of each foil pouch. 
+    2. Place each rack **bone-side down** on its own foil packet.
+    3. Distribute **¾ cup** of dark brown sugar and drizzle **½ cup** honey evenly over the meat
+    4. Distribute **¾ cup** of apple juice (**¼ cup each**) evenly into the bottom of foil pouch. 
 10. **Seal & Tenderize:** Wrap the foil tightly ensuring there are no leaks. Return the wrapped ribs to the grill, **meat-side down**, and cook for **2 hours** at **225°F**. 
 
 ### Part 5: The Final "1" (Glaze & Finish)
-11. **Unwrap:** Remove the ribs from the grill and open the foil (watch out for hot steam). Discard the foil and excess liquid. 
+11. **Unwrap:** Remove the ribs from the grill and open the foil (watch out for hot steam).
 12. **Sauce & Set:** Place the ribs back on the grates, **bone-side down**. Brush a generous layer of BBQ sauce over the top of the ribs. 
 13. **Finish:** Close the lid and let the ribs cook at **225°F** for **1 more hour**, or until the sauce is sticky and caramelized, and the internal temperature reaches roughly **200°F–205°F**.
 14. **Rest & Serve:** Remove the ribs, let them rest for **10 to 15 minutes**, then slice between the bones and serve
