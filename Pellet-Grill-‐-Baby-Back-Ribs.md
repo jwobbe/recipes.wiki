@@ -13,7 +13,7 @@
 
 ## Instructions
 
-## Important: Meat-Side vs. Bone-Side
+### Important: Meat-Side vs. Bone-Side
 Throughout this cook, you will flip the ribs at very specific times. Here's the playbook:
 * **During the Smoke (Bone-Side Down):** This protects the meat from drying out.
 * **During the Wrap (Meat-Side Down):** This tenderizes the meat.
