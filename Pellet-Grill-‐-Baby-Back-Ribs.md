@@ -45,7 +45,7 @@ Throughout this cook, you will flip the ribs at very specific times. Here's the 
 8. **Prepare the Foil:** Tear off two large sheets of heavy-duty aluminum foil for each rack. 
 9. **Wrap with Liquid:**
     1. Distribute **¾ cup** of dark brown sugar and drizzle **½ cup** honey evenly over the center of each piece of foil
-    2. Place each rack **bone-side down** on its own foil packet over the honey and brown sugar.
+    2. Place each rack **rib-side down** on its own foil packet over the honey and brown sugar.
     3. Distribute **¾ cup** of apple juice (**¼ cup each**) evenly into the bottom of foil pouch. 
 10. **Seal & Tenderize:** Wrap the foil tightly ensuring there are no leaks. Return the wrapped ribs to the grill, **meat-side down**, and cook for **2 hours** at **225°F**. 
 
